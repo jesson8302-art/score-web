@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next:*)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :3000)",
+      "Bash(node -e ':*)",
+      "Bash(npm run:*)",
+      "Bash(xxd \"C:\\\\Users\\\\차강사\\\\SCORE-WEb\\\\app\\\\\\(auth\\)\\\\layout.tsx\")",
+      "Bash(printf:*)",
+      "Bash(npm list:*)",
+      "Bash(npm install:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/scores)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/setlists)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/upload)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/share/test-token)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/setlists/test/edit)",
+      "Bash(firebase --version)",
+      "Bash(firebase deploy:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm info:*)",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(vercel --version)",
+      "Bash(npx vercel:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
